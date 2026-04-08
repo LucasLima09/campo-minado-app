@@ -4,8 +4,6 @@ Um clássico jogo de Campo Minado (Minesweeper) desenvolvido utilizando o framew
 
 ## 📸 Prints do Aplicativo
 
-> _Substitua os links abaixo pelas suas imagens (prints) do aplicativo rodando. Adicione as imagens na pasta do seu projeto e atualize o caminho do `src`._
-
 <p align="center">
   <img src="assets/images/inicio.png" width="30%" alt="Tela Inicial do App" />
   &nbsp;&nbsp;&nbsp;&nbsp;
